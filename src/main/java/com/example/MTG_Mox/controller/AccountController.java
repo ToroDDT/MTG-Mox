@@ -19,7 +19,6 @@ import com.example.MTG_Mox.service.CardsService;
 import com.example.MTG_Mox.service.CommanderService;
 import com.example.MTG_Mox.service.PasswordResetService;
 import com.example.MTG_Mox.validate.EmailValidatorJavaImpl;
-import com.fasterxml.jackson.core.JsonGenerationException;
 import com.fasterxml.jackson.databind.ObjectMapper;
 
 import jakarta.mail.MessagingException;
@@ -27,7 +26,6 @@ import jakarta.transaction.Transactional;
 import jakarta.validation.Valid;
 
 import org.springframework.beans.factory.annotation.Autowired;
-import org.springframework.boot.autoconfigure.couchbase.CouchbaseProperties.Io;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.stereotype.Controller;
