@@ -4,7 +4,7 @@ A full-stack web application for **Magic: The Gathering** players to search, fil
 MTG Mox makes it easy to explore cards, create and manage decks, and even contact local shops with completed decklists.
 
 ---
-## 💡 Motivation
+## Motivation
 
 As a longtime Magic: The Gathering player, I was frustrated by how scattered and time-consuming the deckbuilding process had become.  
 I constantly found myself jumping between multiple websites to:
@@ -19,7 +19,7 @@ It brings **everything into one unified platform** — letting players:
 - Keep track of cards they already own  
 - Send completed decklists directly to local shops to r
 
-## ✨ Features
+## Features
 
 - **Card Search & Filtering**
   - Integrated with the [Scryfall API](https://scryfall.com/docs/api) for real-time card search.
@@ -48,13 +48,10 @@ It brings **everything into one unified platform** — letting players:
 
 ---
 
-## 🛠️ Tech Stack
+## Stack
 
 **Frontend:**
-- React
-- Axios
-- TailwindCSS (or your chosen CSS framework)
-- Vite / Create React App
+  Javascript
 
 **Backend:**
 - Java 21+
@@ -67,11 +64,3 @@ It brings **everything into one unified platform** — letting players:
 **APIs:**
 - [Scryfall API](https://scryfall.com/docs/api) — for fetching card data
 
----
-
-## ⚙️ Setup & Installation
-
-### 1. Clone the repository
-```bash
-git clone git@github.com:ToroDDT/MTG-Mox.git
-cd MTG-Mox
