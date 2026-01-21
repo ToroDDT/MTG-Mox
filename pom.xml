@@ -12,7 +12,7 @@
 	<artifactId>MTG-Mox</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
 	<name>MTG-Mox</name>
-	<description>A build that implements much of moxfield functionality with added features</description>
+	<description>A build that implements much of Moxfield functionality with added features</description>
 	<url/>
 	<licenses>
 		<license/>
