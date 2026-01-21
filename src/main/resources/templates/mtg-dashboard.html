@@ -2,13 +2,40 @@
 <html lang="en" xmlns:th="https://www.thymeleaf.org/">
 <head>
     <meta charset="ISO-8859-1">
-    <title>Employee</title>
+    <title>MTG-Dashboard</title>
+    <link rel="stylesheet" th:href="@{/mtg-dashboard.css}">
 </head>
 <body>
+<div class="main">
+   <div class="midfield-section">
+       <div class="userProfile">
+           <div class="logo"></div>
+           <div class="username">DavidDDT</div>
+       </div>
+       <h1 class="commander-name" th:text="${commander}">Commander Name</h1>
 
-    <div id="">
-        <div th:text="${commander.name}"></div>
     </div>
 
+    <div class="edit-section">
+        <div class="deck-actions">
+            <div>Bulk Edit</div>
+            <div>Buy Deck</div>
+        </div>
+
+        <div class="autocomplete-container">
+            <div class="search-container">
+                <input type="text"
+                       id="commanderInput"
+                       list="commanderOptions"
+                       placeholder="Search for a card..."
+                       autocomplete="off">
+                <datalist id="commanderOptions">
+                    <option th:each="name : ${allCards}" th:value="${name}"></option>
+                </datalist>
+            </div>
+        </div>
+    </div>
+
+</div>
 </body>
 </html>
