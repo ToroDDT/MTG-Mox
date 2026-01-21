@@ -169,7 +169,7 @@ public class AccountController {
   }
 
   @GetMapping("/user")
-  public ResponseEntity<?> getProfile() {
+  public String getPlayerProfile(Model model) {
     // var userName = principal.getName();
     String currentCommander = "";
     try {
@@ -177,11 +177,8 @@ public class AccountController {
     } catch (Exception e) {
       e.printStackTrace();
     }
-    Map<String, String> responseData = new HashMap<>();
-    // responseData.put("userName", userName);
-    responseData.put("commander", currentCommander);
-
-    return new ResponseEntity<>(responseData, HttpStatus.OK);
+    model.addAttribute("commander", currentCommander);
+    return "mtg-dashboard";
   }
 
   @PostMapping("/advance-search")
