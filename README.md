@@ -1,4 +1,4 @@
-# 🧙‍♂️ MTG Mox — Magic: The Gathering Deckbuilder
+# MTG Mox — Magic: The Gathering Deckbuilder
 
 A full-stack web application for **Magic: The Gathering** players to search, filter, and build decks using live data from the **Scryfall API**.  
 MTG Mox makes it easy to explore cards, create and manage decks, and even contact local shops with completed decklists.
